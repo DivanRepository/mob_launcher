@@ -1,0 +1,33 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": true,
+  "category": "misc",
+  "pattern": [
+    "*@&--",
+    "xxs  "
+  ],
+  "key": {
+    "*": {
+      "item": "create:precision_mechanism"
+    },
+    "@": {
+      "item": "create:gearshift"
+    },
+    "&": {
+      "item": "create:mechanical_pump"
+    },
+    "-": {
+      "item": "create:fluid_pipe"
+    },
+    "x": {
+      "item": "minecraft:copper_ingot"
+    },
+    "s": {
+      "item": "create:item_vault"
+    }
+  },
+  "result": {
+    "id": "mobcannon:mob_cannon",
+    "count": 1
+  }
+}

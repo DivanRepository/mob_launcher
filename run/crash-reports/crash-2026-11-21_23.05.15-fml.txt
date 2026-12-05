@@ -1,0 +1,92 @@
+---- Minecraft Crash Report ----
+// Daisy, daisy...
+
+Time: 2026-11-21 23:05:15
+Description: Mod loading failures have occurred; consult the issue messages for more details
+
+net.neoforged.neoforge.logging.CrashReportExtender$ModLoadingCrashException: Mod loading has failed
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Mod loading issue for: jei --
+Details:
+	Mod file: /E:/mobgun/mob-cannon/run/mods/jei-1.21.1-neoforge-19.71.0.475.jar
+	Failure message: Mod jei requires neoforge 21.1.238 or above
+		Currently, neoforge is 21.1.219
+		
+	Mod version: 19.71.0.475
+	Mod issues URL: https://github.com/mezz/JustEnoughItems/issues?q=is%3Aissue
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: jei --
+Details:
+	Mod file: /E:/mobgun/mob-cannon/run/mods/jei-1.21.1-neoforge-19.71.0.475.jar
+	Failure message: Mod jei requires mezz_config 0.6.10 or above, and below 1.0.0
+		Currently, mezz_config is not installed
+		
+	Mod version: 19.71.0.475
+	Mod issues URL: https://github.com/mezz/JustEnoughItems/issues?q=is%3Aissue
+	Exception message: <No associated exception found>
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.1
+	Minecraft Version ID: 1.21.1
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 21.0.10, Oracle Corporation
+	Java VM Version: Java HotSpot(TM) 64-Bit Server VM (mixed mode, sharing), Oracle Corporation
+	Memory: 127756144 bytes (121 MiB) / 650117120 bytes (620 MiB) up to 8430551040 bytes (8040 MiB)
+	CPUs: 16
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD Ryzen 7 5800H with Radeon Graphics         
+	Identifier: AuthenticAMD Family 25 Model 80 Stepping 0
+	Microarchitecture: Zen 3
+	Frequency (GHz): 3.19
+	Number of physical packages: 1
+	Number of physical CPUs: 8
+	Number of logical CPUs: 16
+	Graphics card #0 name: AMD Radeon(TM) Graphics
+	Graphics card #0 vendor: Advanced Micro Devices, Inc.
+	Graphics card #0 VRAM (MiB): 512.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 30.0.13036.2
+	Graphics card #1 name: NVIDIA GeForce RTX 3060 Laptop GPU
+	Graphics card #1 vendor: NVIDIA
+	Graphics card #1 VRAM (MiB): 6144.00
+	Graphics card #1 deviceId: VideoController2
+	Graphics card #1 versionInfo: 32.0.15.9174
+	Memory slot #0 capacity (MiB): 16384.00
+	Memory slot #0 clockSpeed (GHz): 3.20
+	Memory slot #0 type: DDR4
+	Memory slot #1 capacity (MiB): 16384.00
+	Memory slot #1 clockSpeed (GHz): 3.20
+	Memory slot #1 type: DDR4
+	Virtual memory max (MiB): 34205.98
+	Virtual memory used (MiB): 18594.85
+	Swap memory total (MiB): 2048.00
+	Swap memory used (MiB): 149.91
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 47803.29, total: 244647.00
+	Space in storage for workdir (MiB): available: 45933.34, total: 242687.00
+	JVM Flags: 2 total; -XX:+IgnoreUnrecognizedVMOptions -XX:+AllowEnhancedClassRedefinition
+	ModLauncher: 11.0.5+main.901c6ea8
+	ModLauncher launch target: forgeclientdev
+	ModLauncher services: 
+		sponge-mixin-0.15.2+mixin.0.8.7.jar mixin PLUGINSERVICE 
+		loader-4.0.42.jar slf4jfixer PLUGINSERVICE 
+		loader-4.0.42.jar runtime_enum_extender PLUGINSERVICE 
+		at-modlauncher-10.0.1.jar accesstransformer PLUGINSERVICE 
+		loader-4.0.42.jar runtimedistcleaner PLUGINSERVICE 
+		modlauncher-11.0.5.jar mixin TRANSFORMATIONSERVICE 
+		modlauncher-11.0.5.jar fml TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		javafml@4.0
+		lowcodefml@4.0
+		minecraft@4.0
+	Mod List: 
+		neoforge-21.1.219.jar                             |Minecraft                     |minecraft                     |1.21.1              |Manifest: NOSIGNATURE
+		neoforge-21.1.219.jar                             |NeoForge                      |neoforge                      |21.1.219            |Manifest: NOSIGNATURE

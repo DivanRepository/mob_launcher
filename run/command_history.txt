@@ -1,0 +1,39 @@
+/tick rate 2000
+/time set day
+/tick rate 2
+/tick rate 20
+/tick rate 2
+/tick rate 20
+/tick rate 2
+/tick rate 20
+/tick rate 2
+/tick rate 5
+/tick rate 20
+/tick rate 5
+/tick rate 20
+/summon minecraft:iron_golem
+/tick rate 20
+/tick rate 5
+/tick rate 20
+/summon minecraft:iron_golem
+/tick rate 5
+/tick rate 20
+/tick rate 5
+/tick rate 20
+/time set day
+/weather clear 1000d
+/time set day
+/time set da
+/time set day
+/tick rate 5
+/time set day
+/time set
+/time set night
+/time set day
+/time set night
+/effect give Dev minecraft:night_vision infinite 1
+/time set night
+/time set day
+/time set night
+/weather clear
+/time set night

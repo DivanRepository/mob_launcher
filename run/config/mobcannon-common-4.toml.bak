@@ -1,0 +1,55 @@
+#Multiplier for suck/shrink speed. <1 = slower, >1 = faster
+# Default: 1.0
+# Range: 0.1 ~ 2.0
+suckSpeedMultiplier = 0.8
+#Disable mob AI while being sucked (restored when suck stops)
+disableAiWhileSucking = true
+#Aggro mode: none = no aggro, mob = aggro on mob projectile, player = aggro on shooter
+#Allowed Values: NONE, MOB, PLAYER
+aggroMode = "PLAYER"
+#First-person: forward offset
+# Default: 0.85
+# Range: 0.0 ~ 5.0
+fpForward = 0.85
+#First-person: right offset
+# Default: 0.32
+# Range: -2.0 ~ 2.0
+fpRight = 0.32
+#First-person: down offset
+# Default: 0.25
+# Range: 0.0 ~ 2.0
+fpDown = 0.25
+#Third-person: forward offset
+# Default: 1.5
+# Range: 0.0 ~ 5.0
+tpForward = 1.5
+#Third-person: right offset
+# Default: -0.1
+# Range: -2.0 ~ 2.0
+tpRight = -0.1
+#Third-person: down offset
+# Default: 0.55
+# Range: 0.0 ~ 2.0
+tpDown = 0.55
+#Damage = ceil(maxEdge) * this multiplier
+# Default: 5.0
+# Range: 0.0 ~ 1000.0
+damageMultiplier = 5.0
+#Entity type IDs that cannot be caught by the cannon (bosses, warden)
+blacklist = ["minecraft:warden", "minecraft:ender_dragon", "minecraft:wither", "minecraft:elder_guardian"]
+#Extra magazine scale added at full load: scale = 1 + fill * this
+# Default: 0.5
+# Range: 0.0 ~ 3.0
+magazineGrowFactor = 0.5
+#Magazine attachment pivot X (model units 0..16)
+# Default: 7.95711
+# Range: -16.0 ~ 16.0
+magazinePivotX = 7.95711
+#Magazine attachment pivot Y (model units 0..16)
+# Default: 7.8
+# Range: -16.0 ~ 16.0
+magazinePivotY = 7.8
+#Magazine attachment pivot Z (model units 0..16)
+# Default: 3.0
+# Range: -16.0 ~ 16.0
+magazinePivotZ = 3.0

@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.kilo.mobcannon.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "mobcannon.refmap.json",
+  "mixins": [
+    "EntityPushMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
